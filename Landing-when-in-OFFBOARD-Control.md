@@ -1,0 +1,1 @@
+Landing in OFFBOARD control is easier then expected. There is a custom flight mode called "AUTO.LAND". Thus the most straight forward way to land is first reach the position of landing destination, then change flight mode to "AUTO.LAND". Now the program exits when it detected mode change, but latter on I may add a landed check.
